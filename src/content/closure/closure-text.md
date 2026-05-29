@@ -4,9 +4,7 @@ closure:
   title: Bienvenue Chez Nous!!
   description: >
     
-    Bonjour , le restaurant est fermé du 23 Mars au lundi 30 Mars inclus, à
-    bientôt.
-
-    Nous serons ouvert exceptionnellement le lundi de Pâques 6 avril.
+    Bonjour , le restaurant sera fermé du  1er juin au lundi 8 inclus.
+    Réouverture le mardi  9 juin. A bientôt. 
   tag: Bon appétit !
 ---
