@@ -4,7 +4,7 @@ closure:
   title: Bienvenue Chez Nous!!
   description: >
     
-    Bonjour , le restaurant est fermé du 23 décembre au lundi 5 janvier inclus.
-    bonnes fêtes de fin d'année, à bientôt.
+    Bonjour , le restaurant sera fermé du  1er juin au lundi 8 inclus.
+    Réouverture le mardi  9 juin. A bientôt. 
   tag: Bon appétit !
 ---
